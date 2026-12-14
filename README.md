@@ -6,9 +6,9 @@ This is a Java console program that manages students and a course. It stores stu
 
 | File | Purpose |
 |---|---|
-| `../src/Student.java` | Describes one student |
-| `../src/Course.java` | Describes a course and its students |
-| `../src/Main.java` | Driver program that creates objects and prints results |
+| `src/Student.java` | Describes one student |
+| `src/Course.java` | Describes a course and its students |
+| `src/Main.java` | Driver program that creates objects and prints results |
 
 The project uses variables and data types, conditions, loops, arrays, classes and objects, constructors, methods and encapsulation.
 
@@ -58,7 +58,7 @@ java Main
 
 ## Screenshots
 
-![img.png](../img.png)
+![img.png](docs/screenshots/output.png)
 
 ## Reflection
 
