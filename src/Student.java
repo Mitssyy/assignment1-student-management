@@ -18,8 +18,10 @@ public class Student {
     public void setId(String id) {this.id = id; }
     public String getMajor() {return major;}
     public void setMajor(String major) {this.major = major;}
-    public Double getGpa() {return gpa;}
-    public void setGpa(Double gpa) { this.gpa = gpa;}
+    public double getGpa() {return gpa;}
+    public void setGpa(double gpa) {
+        if (gpa >= 0.0 && gpa<=4.0) this.gpa = gpa;
+    }
     public int getCredits() {return credits;}
     public void setCredits(int credits) {this.credits = credits;}
     public void addCredits (int c)  { if (c>0) {this.credits+=c;}}
