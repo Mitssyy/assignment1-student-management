@@ -30,10 +30,11 @@ public class Main {
         System.out.println("highest Credit Student: " + course.highestCreditStudent());
         System.out.print("\n\n");
         System.out.println("The best GPA: " + getTopStudent(arr).getName());
-        System.out.println("Nuber of Honors: " + countHonors(arr));
+        System.out.println("Number of Honors: " + countHonors(arr));
         System.out.println("Total Credit earned: " + totalCredits(arr));
     }
     public static Student getTopStudent(Student[] arr) {
+        if (arr == null || arr.length == 0) return null;
         Student top = arr[0];
         for (int i = 1; i < arr.length; i++) {
             Student s = arr[i];

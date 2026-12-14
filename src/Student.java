@@ -23,7 +23,7 @@ public class Student {
         if (gpa >= 0.0 && gpa<=4.0) this.gpa = gpa;
     }
     public int getCredits() {return credits;}
-    public void setCredits(int credits) {this.credits = credits;}
+    public void setCredits(int credits) {if (credits>=0) this.credits = credits;}
     public void addCredits (int c)  { if (c>0) {this.credits+=c;}}
     public void updateGPA(double newGPA) {this.gpa = newGPA;}
     public boolean isHonors() {return this.gpa >= 3.5; }
